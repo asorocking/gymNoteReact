@@ -3,7 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
-import GymNote from './pages/GymNote';
+import GymNote from './layouts/GymNote';
 import KbjuPage from './pages/KbjuPage';
 
 function App() {
